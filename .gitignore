@@ -1,0 +1,7 @@
+# Jangan commit data sensitif
+*.key
+*.pem
+.env
+*.pcap
+secrets/
+.DS_Store
