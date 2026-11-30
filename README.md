@@ -7,7 +7,7 @@
 - **Nama:** HAIKEL STEPANUS MILALA
 - **Status:** Mahasiswa — SATYA TERRA BHINNEKA / INFORMATIKA
 - **Fokus karier:** SOC Analyst / Cloud Security / GRC Analyst
-- **Kontak:** LinkedIn(https://linkedin.com/in/username) · Email(mailto:haikelstepanusmilala.@gmail.com)
+- **Kontak:** [LinkedIn](https://linkedin.com/in/username) · [Email](mailto:haikelstepanusmilala.@gmail.com)
 
 Repositori ini berisi laporan lab dan proyek kecil yang saya kerjakan sambil belajar. Setiap laporan memakai format yang sama: ringkasan, skenario, langkah analisis, mitigasi, dan pelajaran yang didapat.
 
